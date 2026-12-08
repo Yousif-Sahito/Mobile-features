@@ -7,68 +7,46 @@
     <link rel="stylesheet" href="Mobile.css">
 </head>
 <body>
-      <!-- Hero-Section -->
-    <div class="main">
-        <nav class="nav">
-            <div class="logo">
-              <img src="logo.png" alt="" class="logo">
-        </div>
-        <div class="nav-links">
-        <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">Phone</a></li>
-            <li><a href="#">Accessories</a></li>
-            <li><a href="#">Cart</a></li>
-        </ul>
-        </div>     
-        </nav>
-
-
-               <!-- Content-Section-->
-        <div class="information">
-            <div class="overlay">
-
+    <main class="main">
+        <nav class="nav" aria-label="Main navigation">
+            <div class="logo"><img src="logo.png" alt=""></div>
+            <div class="nav-links">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Phone</a></li>
+                    <li><a href="#">Accessories</a></li>
+                    <li><a href="#">Cart</a></li>
+                </ul>
             </div>
+        </nav>
+        <div class="information">
+            <div class="overlay" aria-hidden="true"></div>
             <img src="mobile.png" alt="" class="mobile">
             <div id="circle">
                 <div class="feature one">
-                    <img src="camera.png" alt="">
-                    <div>
-                        <h1>Camera</h1>
-                        <p>12MP, Wide Angle Lens</p>
-                    </div>
+                    <img src="camera.png" alt="" aria-hidden="true">
+                    <div><h1>Camera</h1><p>12MP, Wide Angle Lens</p></div>
                 </div>
-                <div class="feature two ">
-                    <img src="processor.png" alt="">
-                    <div>
-                        <h1>Processor</h1>
-                        <p>Snapdragon Octa-core 11nm</p>
-                    </div>
+                <div class="feature two">
+                    <img src="processor.png" alt="" aria-hidden="true">
+                    <div><h1>Processor</h1><p>Snapdragon Octa-core 11nm</p></div>
                 </div>
                 <div class="feature three">
-                    <img src="display.png" alt="">
-                    <div>
-                        <h1>Display</h1>
-                        <p>6.5" Mini-Drop Fullscreen </p>
-                    </div>
+                    <img src="display.png" alt="" aria-hidden="true">
+                    <div><h1>Display</h1><p>6.5" Mini-Drop Fullscreen</p></div>
                 </div>
                 <div class="feature four">
-                    <img src="battery.png" alt="">
-                    <div>
-                        <h1>Battery</h1>
-                        <p>5600mAH, 720Hrs Standby</p>
-                    </div>
+                    <img src="battery.png" alt="" aria-hidden="true">
+                    <div><h1>Battery</h1><p>5600mAH, 720Hrs Standby</p></div>
                 </div>
             </div>
         </div>
-
-          <!-- Controls-Section -->
-     <div class="controls">
-        <img src="arrow.png" id="upBtn">
-        <h3>Features</h3>
-        <img src="arrow.png" id="downBtn">
-     </div>
-    </div>
-   <script src="Mobile.js"></script>
+        <div class="controls">
+            <button type="button" id="upBtn" class="feature-control" aria-label="Rotate features up"><img src="arrow.png" alt="" aria-hidden="true"></button>
+            <h3>Features</h3>
+            <button type="button" id="downBtn" class="feature-control" aria-label="Rotate features down"><img src="arrow.png" alt="" aria-hidden="true"></button>
+        </div>
+    </main>
+    <script src="Mobile.js"></script>
 </body>
 </html>
